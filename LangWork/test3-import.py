@@ -4,7 +4,7 @@ import sys
 print(sys.version)
 
 # ✅ pip install streamlit
-import streamlit as st
+import streamlit as st 
 print('streamlit', st.__version__)
 
 # ✅ pip install langchain
@@ -55,7 +55,7 @@ from langchain_core.tools.simple import Tool
 from langchain_core.tools.structured import StructuredTool
 
 # ✅ pip install langchain-community
-# ⏳langchain_community 2026년 5월 종료가 발표되어 더 이상 업데이트되지 않습니다.
+# ⏳langchain_community 2026년 5월 종료가 발표되어 더 이상 업데이트되지 않습니다. 
 # 당장은 동작하지만 import할 때 경고가 출력.
 import langchain_community
 print("langchain_community", langchain_community.__version__)
@@ -154,7 +154,6 @@ from langchain_pinecone.vectorstores import PineconeVectorStore
 # 랭그래프 langgraph
 import langgraph
 from langgraph.graph import StateGraph
-
 
 
 
